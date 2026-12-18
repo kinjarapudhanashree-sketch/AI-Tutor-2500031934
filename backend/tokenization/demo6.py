@@ -1,6 +1,9 @@
 # Word Level Tokenization
-text=input("Enter a sentence: ") or "I love programming in Python!"
-print("Text:", text)
+
+text=input("Enter a sentence:" ) or "I love learning python"
+
 tokens=text.split()
-print("Tokens:", tokens)
-print("Length of tokens:", len(tokens))
+
+print("Text:",text)
+print("Tokens:",tokens)
+print("Length of tokens:",len(tokens))

@@ -1,14 +1,2 @@
-# Python virtual environments
-darkweb/
-venv/
-.venv/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Environment variables
+project.txt
 .env
-Backend/darkweb/
-__pycache__/
-*.pyc
